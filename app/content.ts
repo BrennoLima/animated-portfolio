@@ -138,7 +138,7 @@ export const projects: Project[] = [
 			'Real elevation data becomes a printable model at a real map scale, such as 1:100,000, with the print size, vertical exaggeration, smoothing, and detail all adjustable before download.',
 		shot: {
 			src: peakPrintShot,
-			alt: 'A 3D model of Mount Fuji in Peak Print, built from real elevation data and ready to print.',
+			alt: 'Peak Print with Mount Fuji loaded: print settings such as base thickness, detail, and surface on the left, and the 3D terrain model on a print bed.',
 		},
 		stack: ['Next.js', 'Three.js', 'STL', '3MF'],
 		url: 'https://main.drl6otozmck75.amplifyapp.com/?name=Mount+Fuji&lat=35.36284&lon=138.73077&km=12',
@@ -163,14 +163,14 @@ export const projects: Project[] = [
 		name: 'Illustration portfolio',
 		kind: 'luciehoca.art',
 		summary:
-			'A React site for an illustrator, with a responsive layout, custom visual design, and animation.',
+			'A portfolio for an illustrator, built like a small studio. Every painting has its own page, some let you look closer at hidden details, and commissions start with a short “tell me the story” form.',
 		underTheHood:
-			'The logo and visual identity were designed around her favourite colours and typography, then built as reusable React components.',
+			'A build script turns her print-size masters, up to 7.5 MB each, into screen-sized WebP images, and every page is prerendered, so the site loads fast and still works without JavaScript.',
 		shot: {
 			src: lucieShot,
-			alt: 'Lucie Hoca’s home page: her mushroom-and-book logo, the title Illustrator and Visual Storyteller, and a painted wizard illustration.',
+			alt: 'Lucie Hoca’s home page: her name, a line about painting story-filled worlds from a studio in Calgary, and her wizard painting The Alchemist in a lilac frame.',
 		},
-		stack: ['React', 'Responsive design', 'Animation', 'Logo design'],
+		stack: ['React Router', 'TypeScript', 'GSAP', 'Image pipeline'],
 		url: 'https://luciehoca.art/',
 		urlLabel: 'Visit the site',
 		repoUrl: 'https://github.com/BrennoLima/LucieHoca',
